@@ -1,0 +1,18 @@
+{
+  "name": "genai",
+  "version": "1.0.0",
+  "description": "Practice for my GenAI things ",
+  "main": "llm.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/genai": "^1.21.0",
+    "axios": "^1.12.2",
+    "dotenv": "^17.2.2",
+    "readline-sync": "^1.4.10"
+  }
+}
